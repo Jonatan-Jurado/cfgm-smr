@@ -56,11 +56,13 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > 
 > > [!network]- 🔌 Redes Locales
 > > - [[Tema_1_RL|Tema 1 - RA1]]
+> > - [[Tema_2_RL|Tema 2- RA2]]
 > 
 >> [!briefcase]- 🚀 Itinerario Personal para la Empleabilidad II 
 > 
 > > [!file-spreadsheet]- 📊 Aplicaciones Ofimáticas
 > > - [[Tema_1_AO|Tema 1 - RA1]]
+> > - [[Tema_2_AO|Tema 2 - RA2]]
 
 > [!edit]- ✍️ TEST
 > > [!check]- Montaje y Mantenimiento
@@ -108,9 +110,11 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > 
 >> [!check]- Redes Locales
 >> - [[CFGM/Tests/Redes Locales/Tema 1|Tema 1 - RA1]]
+>> - [[CFGM/Tests/Redes Locales/Tema 2|Tema 2 - RA2]]
 >
 >> [!check]- Aplicaciones Ofimáticas
 >> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 1|Tema 1 - RA1]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 2|Tema 2 - RA2]]
 
 > [!abstract]- 📚 GLOSARIO
 > - [[1_index|Glosario de Términos]]
