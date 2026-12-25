@@ -52,7 +52,15 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > > [!server]- 🌐 Sistemas Operativos en Red 
 > > - [[Tema_1_SOR|Tema 1 - RA1]]
 > > - [[Tema_2_SOR|Tema 2 - RA1]]
+> > - [[Tema_3_SOR|Tema 3 - RA3]]
 > > - [[Tema_4_SOR|Tema 4 - RA1]] 
+> > - [[Tema_5_SOR|Tema 5 - RA2]]
+> > - [[Tema_6_SOR|Tema 6 - RA4]]
+> > - [[Tema_2_SOR#2.5. FALLOS Y MONITORIZACIÓN DEL SISTEMA|Tema 2.5 - RA5]]
+> > - [[Tema_4_SOR#4.7. MONITORIZACIÓN DEL SISTEMA|Tema 4.7 - RA5]]
+> > - [[Tema_4_SOR#4.8. ACTIVIDAD Y RENDIMIENTO DEL SISTEMA|Tema 4.8 - RA5]]
+> > - [[Tema_4_SOR#4.9. POSIBLES ERRORES Y SOLUCIONES|Tema 4.9 - RA5]]
+> > - [[Tema_7_SOR|Tema 7 - RA6]]
 > 
 > > [!network]- 🔌 Redes Locales
 > > - [[Tema_1_RL|Tema 1 - RA1]]
@@ -106,7 +114,12 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > > [!check]- Sistemas Operativos en Red
 > > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 1|Tema 1 - RA1]]
 > > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 2|Tema 2 - RA1]]
+> > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 3|Tema 3 - RA3]]
 > > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 4|Tema 4 - RA 1]] 
+> > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 5|Tema 5 - RA2]]
+> > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 6|Tema 6 - RA4]]
+> > - [[CFGM/Tests/Sistemas Operativos en Red/RA 5|Temas 2.5, 4.7, 4.8 y 4.9 - RA5]]
+> > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 7|Tema 7 - RA6]]
 > 
 >> [!check]- Redes Locales
 >> - [[CFGM/Tests/Redes Locales/Tema 1|Tema 1 - RA1]]

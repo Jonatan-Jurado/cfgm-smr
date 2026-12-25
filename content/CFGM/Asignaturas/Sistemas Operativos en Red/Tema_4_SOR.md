@@ -370,3 +370,44 @@ Puede realizarse:
 
 ```bash
 sudo apt install iptraf
+```
+
+La disponibilidad y el nombre de los paquetes pueden variar según la distribución.
+
+### HERRAMIENTAS GRÁFICAS
+
+El **Monitor del sistema** permite consultar procesos, uso de CPU y memoria, red y sistemas de archivos. También existen analizadores gráficos para revisar el espacio ocupado en disco.
+
+## 4.8. ACTIVIDAD Y RENDIMIENTO DEL SISTEMA
+
+Después de detectar un problema mediante la monitorización, se consultan los registros para investigar su causa.
+
+### REGISTROS DEL SISTEMA
+
+Los archivos **log** registran sucesos como errores de servicios, problemas de hardware y fallos de autenticación. Muchos se encuentran en `/var/log`.
+
+- **rsyslog:** servicio que puede recoger y clasificar mensajes del sistema.
+- **Mensajes generales:** información y errores del sistema.
+- **Autenticación:** intentos de acceso y eventos de seguridad.
+- **Correo y cron:** eventos de los servicios correspondientes, cuando están configurados.
+
+Los nombres de archivo y la forma de registrar eventos cambian según la distribución. En sistemas con systemd, `journalctl` permite consultar el diario del sistema.
+
+### PROBLEMAS DE RENDIMIENTO
+
+La lentitud puede estar relacionada con falta de memoria, disco lleno, procesos que consumen recursos o problemas de red. Conviene revisar las medidas y registros antes de decidir una solución.
+
+La **swap** es espacio de intercambio que puede utilizarse cuando falta memoria física. Ayuda a gestionar la presión de memoria, pero no sustituye al rendimiento de la RAM.
+
+El manual menciona técnicas antiguas de aceleración del arranque; las herramientas disponibles dependen de la versión del sistema.
+
+## 4.9. POSIBLES ERRORES Y SOLUCIONES
+
+- **Periférico no detectado:** comprobar la conexión y utilizar otro dispositivo de entrada si es posible.
+- **Problemas gráficos:** revisar compatibilidad y controlador; un modo gráfico básico puede ayudar al diagnóstico.
+- **Dispositivo no reconocido:** verificar compatibilidad, conexión y controladores.
+- **Particiones incorrectas:** revisar el diseño y los mensajes de error antes de realizar cambios en disco.
+- **Fallo de arranque o entorno gráfico:** consultar registros y configuración; la solución depende del gestor de arranque y del entorno instalado.
+- **Memoria no reconocida:** revisar la configuración de la máquina y consultar, por ejemplo, `free -h` o `/proc/meminfo`.
+
+Ante una incidencia, documentar el síntoma, la causa identificada, los pasos aplicados y el resultado.
