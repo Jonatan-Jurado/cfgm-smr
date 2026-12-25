@@ -75,10 +75,22 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > > - [[Tema_10_RL|Tema 10 - RA5]]
 > 
 >> [!briefcase]- 🚀 Itinerario Personal para la Empleabilidad II 
+>> - [[Tema_1_IPE2|Tema 1 - RA1]]
+>> - [[Tema_2_IPE2|Tema 2 - RA2]]
+>> - [[Tema_3_IPE2|Tema 3 - RA3]]
+>> - [[Tema_4_IPE2|Tema 4 - RA4]]
+>> - [[Tema_5_IPE2|Tema 5 - RA5]]
 > 
 > > [!file-spreadsheet]- 📊 Aplicaciones Ofimáticas
 > > - [[Tema_1_AO|Tema 1 - RA1]]
 > > - [[Tema_2_AO|Tema 2 - RA2]]
+> > - [[Tema_3_AO|Tema 3 - RA3]]
+> > - [[Tema_4_AO|Tema 4 - RA4]]
+> > - [[Tema_5_AO|Tema 5 - RA5]]
+> > - [[Tema_6_AO|Tema 6 - RA6]]
+> > - [[Tema_7_AO|Tema 7 - RA7]]
+> > - [[Tema_8_AO|Tema 8 - RA8]]
+> > - [[Tema_9_AO|Tema 9 - RA9]]
 
 > [!edit]- ✍️ TEST
 > > [!check]- Montaje y Mantenimiento
@@ -128,6 +140,13 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 6|Tema 6 - RA4]]
 > > - [[CFGM/Tests/Sistemas Operativos en Red/RA 5|Temas 2.5, 4.7, 4.8 y 4.9 - RA5]]
 > > - [[CFGM/Tests/Sistemas Operativos en Red/Tema 7|Tema 7 - RA6]]
+>
+> > [!check]- Itinerario Personal para la Empleabilidad II
+> > - [[CFGM/Tests/Itinerario Personal para la Empleabilidad II/Tema 1|Tema 1 - RA1]]
+> > - [[CFGM/Tests/Itinerario Personal para la Empleabilidad II/Tema 2|Tema 2 - RA2]]
+> > - [[CFGM/Tests/Itinerario Personal para la Empleabilidad II/Tema 3|Tema 3 - RA3]]
+> > - [[CFGM/Tests/Itinerario Personal para la Empleabilidad II/Tema 4|Tema 4 - RA4]]
+> > - [[CFGM/Tests/Itinerario Personal para la Empleabilidad II/Tema 5|Tema 5 - RA5]]
 > 
 >> [!check]- Redes Locales
 >> - [[CFGM/Tests/Redes Locales/Tema 1|Tema 1 - RA1]]
@@ -144,6 +163,13 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 >> [!check]- Aplicaciones Ofimáticas
 >> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 1|Tema 1 - RA1]]
 >> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 2|Tema 2 - RA2]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 3|Tema 3 - RA3]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 4|Tema 4 - RA4]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 5|Tema 5 - RA5]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 6|Tema 6 - RA6]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 7|Tema 7 - RA7]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 8|Tema 8 - RA8]]
+>> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 9|Tema 9 - RA9]]
 
 > [!abstract]- 📚 GLOSARIO
 > - [[1_index|Glosario de Términos]]
