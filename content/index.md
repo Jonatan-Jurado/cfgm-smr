@@ -65,6 +65,14 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 > > [!network]- 🔌 Redes Locales
 > > - [[Tema_1_RL|Tema 1 - RA1]]
 > > - [[Tema_2_RL|Tema 2- RA2]]
+> > - [[Tema_3_RL|Tema 3 - RA6]]
+> > - [[Tema_4_RL|Tema 4 - RA3]]
+> > - [[Tema_5_RL|Tema 5 - RA4]]
+> > - [[Tema_6_RL|Tema 6 - RA4]]
+> > - [[Tema_7_RL|Tema 7 - RA5]]
+> > - [[Tema_8_RL|Tema 8 - RA5]]
+> > - [[Tema_9_RL|Tema 9 - RA5]]
+> > - [[Tema_10_RL|Tema 10 - RA5]]
 > 
 >> [!briefcase]- 🚀 Itinerario Personal para la Empleabilidad II 
 > 
@@ -124,6 +132,14 @@ Bienvenido a mi Documentación técnica. Aquí organizo todo lo que voy aprendie
 >> [!check]- Redes Locales
 >> - [[CFGM/Tests/Redes Locales/Tema 1|Tema 1 - RA1]]
 >> - [[CFGM/Tests/Redes Locales/Tema 2|Tema 2 - RA2]]
+>> - [[CFGM/Tests/Redes Locales/Tema 3|Tema 3 - RA6]]
+>> - [[CFGM/Tests/Redes Locales/Tema 4|Tema 4 - RA3]]
+>> - [[CFGM/Tests/Redes Locales/Tema 5|Tema 5 - RA4]]
+>> - [[CFGM/Tests/Redes Locales/Tema 6|Tema 6 - RA4]]
+>> - [[CFGM/Tests/Redes Locales/Tema 7|Tema 7 - RA5]]
+>> - [[CFGM/Tests/Redes Locales/Tema 8|Tema 8 - RA5]]
+>> - [[CFGM/Tests/Redes Locales/Tema 9|Tema 9 - RA5]]
+>> - [[CFGM/Tests/Redes Locales/Tema 10|Tema 10 - RA5]]
 >
 >> [!check]- Aplicaciones Ofimáticas
 >> - [[CFGM/Tests/Aplicaciones Ofimáticas/Tema 1|Tema 1 - RA1]]
